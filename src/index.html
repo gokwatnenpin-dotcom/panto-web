@@ -9,12 +9,12 @@
 <body class="overflow-x-hidden bg-[#ffffff]">
     <header class="bg-[url('/public/images/bg-2.png')] bg-cover bg-center h-271  w-full text-[#ffffff]">
         <nav class="pt-[3vh]">
-            <div class="flex justify-between px-[4vw] my-auto">
+            <div class="flex justify-between px-[4vw] my-auto max-sm:hidden">
                 <div>
-                    <p class="font-medium text-4xl ">Panto</p>
+                    <p class="font-medium text-4xl  cursor-pointer">Panto</p>
                 </div>
                 <div class="">
-                    <ul class="flex gap-[4vw] mt-[2vh]">
+                    <ul class="flex gap-[4vw] mt-[2vh] ">
                         <li><a href="#"><select name="" id=""><option value="">Funiture</option></select></a></li>
                         <li><a href="#">Shop</a></li>
                         <li><a href="#">About Us</a></li>
@@ -29,7 +29,7 @@
             </div>
         </nav>
          <div class=" mt-[30vh]">
-        <p class="font-bold text-7xl font-gilroy flex justify-center">Make your interior more <br>
+        <p class="font-bold text-7xl font-gilroy flex justify-center max-sm:text-4xl max-sm:w-62.5">Make your interior more <br>
          minimalistic & modern</p>
          <br>
          <p class="flex justify-center text-center opacity-75">Turn your room with panto into a lot more minimalist <br>
@@ -47,7 +47,7 @@
 
     </header>
     <!-- why choose us -->
-    <div class="w-full flex justify-around px-[3vw] mt-[5vh] bg-[#ffffff]">
+    <div class="w-full flex justify-around px-[3vw] mt-[5vh] bg-[#ffffff] max-sm:flex-col">
         <div>
             <p class="font-bold text-3xl mt-[8vh]">Why<br>Choosing Us</p>
         </div>
@@ -86,10 +86,10 @@
             </ul>
         </div>
         <!-- chairs -->
-        <div class="flex justify-around mt-[4vh]">
+        <div class="flex justify-around mt-[4vh] max-sm:flex-col">
             <div class="">
                 <img src="/public/images/chair-1.png" class="" alt="">
-                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw]">
+                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw] max-sm:w-[50vw]">
                      <p class="text-[#8D8D8D]">chair</p>
                 <p class="font-medium">Sakarias Armchair</p>
                 <img src="/public/images/5star.png" alt=""> <br>
@@ -102,10 +102,10 @@
             </div>
              <div class="">
                 <img src="/public/images/chair-2.png" class="" alt="">
-                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw]">
+                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw]  max-sm:w-[50vw] ">
                      <p class="text-[#8D8D8D]">chair</p>
                 <p class="font-medium">Baltsar Chair</p>
-                <img src="/public/images/5star.png" alt=""> <br>
+                <img src="/public/images/5star.png" class="max-sm:h-[3vh]" alt=""> <br>
                 <div class="flex justify-around">
                     <div class="mr-[3.3vw]">$ <span class="text-2xl">299</span></div>
                     <div><img src="/public/images/plus-bg.png" class="h-[4vh]" alt=""></div>
@@ -115,7 +115,7 @@
             </div>
              <div class="">
                 <img src="/public/images/chair-3.png" class="" alt="">
-                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw]">
+                <div class="bg-[#ffffff] w-[17vw] h-[25vh] rounded-b-[20px] shadow-xl pl-[2vw] max-sm:w-[50vw]">
                      <p class="text-[#8D8D8D]">chair</p>
                 <p class="font-medium">Anjay Chair</p>
                 <img src="/public/images/5star.png" alt=""> <br>
@@ -128,7 +128,7 @@
             </div>
              <div class="">
                 <img src="/public/images/chair-4.png" class="" alt="">
-                <div class="bg-[#ffffff] w-[17vw] h-[25vh]  mb-[4vh] rounded-b-[20px] shadow-xl pl-[2vw]">
+                <div class="bg-[#ffffff] w-[17vw] h-[25vh]  mb-[4vh] rounded-b-[20px] shadow-xl pl-[2vw] max-sm:w-[50vw]">
                      <p class="text-[#8D8D8D]">chair</p>
                 <p class="font-medium">Nyantuy Chair</p>
                 <img src="/public/images/5star.png" alt=""> <br>
@@ -149,7 +149,7 @@
      </div>
 
      <!-- experiences -->
-      <div class="flex justify-between mt-[5vh]">
+      <div class="flex justify-between mt-[5vh] max-sm:mt-[180vh]">
         <div>
             <img src="/public/images/experiences.jpg" class="w-[40vw] h-[25vw] rounded-tr-[20px] rounded-br-[20px] " alt="">
         </div>
@@ -192,7 +192,7 @@
    
     </div>
     <!-- testimonials -->
-   <div class="flex mt-[5vh] ml-[3.5vw]">
+   <div class="flex mt-[5vh] ml-[3.5vw] max-sm:hidden">
      
         <div class="bg-[url('/public/images/1bg.png')] h-[75vh] w-full bg-no-repeat ">
     <div class="bg-[url('/public/images/white-bg.png')] h-[20vw] bg-no-repeat ml-[2.5vw] mt-[35vh]">
@@ -200,7 +200,7 @@
       
 <div class="flex flex-col justify-center-safe relative top-[10vh] right-[3vw] text-center"> 
     <div> 
-        <p class="font-bold">Bang Upin</p>
+        <p class="font-bold ">Bang Upin</p>
     </div>
     <div> 
         <p>Pedagang Asongan</p> 
@@ -256,7 +256,7 @@
    </div>
    <!-- footer -->
    <div class="flex flex-col justify-around bg-white p-12 px-[6vw] font-sans text-gray-700">
-  <div class="flex justify-between items-start">
+  <div class="flex justify-between items-start  max-sm:flex-col ">
     <div class="flex flex-col w-1/3">
       <div class="text-2xl font-bold mb-6 text-black">Panto</div>
       <div class="text-sm leading-6 mb-24">
@@ -267,7 +267,7 @@
       </div>
     </div>
 
-    <div class="flex gap-24">
+    <div class="flex gap-24 max-sm:flex-col">
       <div class="flex flex-col">
         <div class="text-orange-400 font-medium mb-6">Services</div>
         <ul class="flex flex-col space-y-4 text-sm">
@@ -306,7 +306,7 @@
     </div>
   </div>
 
-  <div class="flex justify-end gap-12 mt-4 text-xs font-medium">
+  <div class="flex justify-end gap-12 mt-4 text-xs font-medium max-sm:flex-col">
     <div>Terms & Conditions</div>
     <div>Privacy Policy</div>
   </div>
